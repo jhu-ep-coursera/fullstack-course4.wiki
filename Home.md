@@ -13,11 +13,11 @@
 - [Module 1 Guidelines](#module-1-guidelines)
   - [Coming Soon](#coming-soon)
 - [Module 2 Guidelines](#module-2-guidelines)
-  - [Coming Soon](#coming-soon-1)
+  - [Github Troubleshooting](#github-troubleshooting)
 - [Module 3 Guidelines](#module-3-guidelines)
-  - [Coming Soon](#coming-soon-2)
+  - [Coming Soon](#coming-soon-1)
 - [Module 4 Guidelines](#module-4-guidelines)
-  - [Coming Soon](#coming-soon-3)
+  - [Coming Soon](#coming-soon-2)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -173,7 +173,26 @@ Note that CMD represents Windows and Bash is typically Linux and OS X is Macinto
 </table>
 
 ## Module 1 Guidelines
-### Coming Soon
+### Github Troubleshooting
+
+1. Problem: git displays "please tell me who you are":
+
+      ```
+      please tell me who you are.
+      run
+      git config --global user.email
+      git config --global user.name
+      To set your account's default identity
+      Omit --global to set the identity only in this repository.
+      Fatal: empty ident name <for <USER@USER-PC.<none>>> not allowed.
+      ```
+
+   Solution: Provide your username and email address. If my name was "John Smith" and email "john@smith.com" I would type:
+
+      ```
+      git config --global user.name "John Smith"
+      git config --global user.email john@smith.com
+      ```
 
 ## Module 2 Guidelines
 ### Coming Soon
