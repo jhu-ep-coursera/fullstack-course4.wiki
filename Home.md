@@ -158,7 +158,7 @@ So, in the location of your HTML files you must also have a stylesheets folder, 
 ###**Lectures and Course Content**
 
 
-####**Q: The lecture video downloads and installs git version 2.6.3, do I need that exact version?**
+####**Q: In the lecture videos, Yaakov downloads and installs git version 2.6.3, do I need that exact version?**
 A: We recommend any version of git equal to or greater than that which Yaakov uses.
 
 So, git version 2.6.4 is fine (as well as anything newer).
