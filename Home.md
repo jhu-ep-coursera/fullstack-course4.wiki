@@ -9,7 +9,7 @@ In the Open: field type **cmd** followed by the **Enter key**.
 A window with a black background, titled Command Prompt, should now be visible.  In Microsoft Windows, the terminal program is also referred to as the Command Prompt.
 
 **For Mac OS X:**
-`Command + Space` for Spotlight search.
+On the keyboard, type Command + Space to do a Spotlight search.
 Type **terminal** into Spotlight search and press the **Enter key**.
 
 
