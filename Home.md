@@ -5,12 +5,12 @@ A: Most users of modern operating systems are familiar with clicking on icons to
 
 **For Microsoft Windows the terminal can be run by following these instructions:**
 On the keyboard, type  ![Windows Logo Key](http://res1.windows.microsoft.com/resbox/en/6.4/main/851aefc6-d9e7-41b6-a160-2a5e45499b33_17.png) + `r` at the same time.
-In the Open: field type cmd followed by the Enter key
+In the Open: field type `**cmd**` followed by the **Enter key**.
 A window with a black background, titled Command Prompt, should now be visible.  In Microsoft Windows, the terminal program is also referred to as the Command Prompt.
 
 **For Mac OS X:**
 `Command + Space` for Spotlight search.
-Type terminal into Spotlight search and press the Enter key.
+Type `**terminal**` into Spotlight search and press the **Enter key**.
 
 
 ####**Q: What is a command prompt?**
