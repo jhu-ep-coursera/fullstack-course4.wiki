@@ -31,7 +31,7 @@ The command prompt tells the user that the terminal program is in a state such t
 
 
 ####**Q: Why does `ls` not work in the terminal?**
-A: `ls` is a command used only in Unix, Linux, and Mac OS X operating systems.  If you are running Microsoft Windows you will have to use dir to list the contents of a folder.
+A: `ls` is a command used only in Unix, Linux, and Mac OS X operating systems.  If you are running Microsoft Windows you will have to use `dir` to list the contents of a folder.
 
 
 ####**Q: What is meant by a ‘path’?**
