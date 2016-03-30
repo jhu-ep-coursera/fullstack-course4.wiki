@@ -84,7 +84,7 @@ Examples on how to use Emmet are as follows (**NOTE: The `=>` is only used to ma
     div#bar      =>      <div id="bar"></div>
     div.foo#bar  =>      <div id="bar" class="foo"></div>
 
-####**Q: Sublime text is not auto-completing after I hit "Control+Space"
+####**Q: Sublime text is not auto-completing after I hit "Control+Space"**
 A: One reason this may not work is because the file hasn't been saved with the extension of .html yet. Another alternative is to manually tell Sublime that this is an HTML page. You can do that by clicking on the "Plane Text" (bottom right) and setting it to HTML.
 
 After that, you can type in 'html', hit Ctrl-Space and it will expand it for you into a basic starter HTML page.
