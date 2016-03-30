@@ -84,6 +84,10 @@ Examples on how to use Emmet are as follows (**NOTE: The `=>` is only used to ma
     div#bar      =>      <div id="bar"></div>
     div.foo#bar  =>      <div id="bar" class="foo"></div>
 
+####**Q: Sublime text is not auto-completing after I hit "Control+Space"
+A: One reason this may not work is because the file hasn't been saved with the extension of .html yet. Another alternative is to manually tell Sublime that this is an HTML page. You can do that by clicking on the "Plane Text" (bottom right) and setting it to HTML.
+
+After that, you can type in 'html', hit Ctrl-Space and it will expand it for you into a basic starter HTML page.
 
 ####**Q: How do I edit multiple lines at the same time in Sublime Text?**
 A: In Microsoft Windows, hold down the **`ctrl`** key on the keyboard while performing a select as you typically do (left mouse button down while moving the mouse over the text you want to select, and then releasing the left mouse button).  Be sure to keep **`ctrl`** down and you can move to another spot within the text and repeat the step with the mouse to select yet another section of text.
