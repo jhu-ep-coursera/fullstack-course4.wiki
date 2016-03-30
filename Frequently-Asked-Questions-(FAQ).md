@@ -6,7 +6,7 @@
   - [The terminal is saying that it cannot find the path I supplied, what is going on?](#q-the-terminal-is-saying-that-it-cannot-find-the-path-i-supplied-what-is-going-on)
  - [Sublime Text, browser-sync, and Other Course Tools](#sublime-text-browser-sync-and-other-course-tools)
   - [How do I use the Sublime Text HTML shortcuts demonstrated in the lecture videos?](#q-how-do-i-use-the-sublime-text-html-shortcuts-demonstrated-in-the-lecture-videos)
-  - [Sublime text is not auto-completing after I hit "Control+Space"](#q-sublime-text-is-not-auto-completing-after-i-hit-controlspace)
+  - [Sublime text is not auto-completing after I hit `ctrl+space`](#q-sublime-text-is-not-auto-completing-after-i-press-ctrlspace)
   - [How do I edit multiple lines at the same time in Sublime Text?](#q-how-do-i-edit-multiple-lines-at-the-same-time-in-sublime-text)
  - [Git](#git)
   - [While typing in my password during an attempt to push files to GitHub, nothing is showing up while I type.  What is going on?](#q-while-typing-in-my-password-during-an-attempt-to-push-files-to-github-nothing-is-showing-up-while-i-type--what-is-going-on)
@@ -95,7 +95,7 @@ This same rule applies to Windows but in Windows the backslash `\` should be use
 ####**Q: How do I use the Sublime Text HTML shortcuts demonstrated in the lecture videos?**
 A: These shortcuts require the Emmet plugin: https://packagecontrol.io/packages/Emmet.  Be sure to follow the directions provided with Emmet to ensure it is property installed and ready to use with Sublime Text.
  
-Examples on how to use Emmet are as follows (**NOTE: The `=>` is only used to map the typed text example to the result.  You do not need to type the `=>` or the text shown after it**):
+Examples on how to use Emmet are as follows (**NOTE:** The => is only used to map the typed text example to the result.  You do not need to type the => or the text shown after it):
 
     Type       to get       
     div          =>      <div></div>   // cursor right in the div text spot
@@ -103,10 +103,10 @@ Examples on how to use Emmet are as follows (**NOTE: The `=>` is only used to ma
     div#bar      =>      <div id="bar"></div>
     div.foo#bar  =>      <div id="bar" class="foo"></div>
 
-####**Q: Sublime text is not auto-completing after I press "ctrl+Space"**
+####**Q: Sublime text is not auto-completing after I press `ctrl+space`**
 A: One reason this may not work is because the file has not yet been saved with the extension of `.html`.  Go ahead and save you file with a name of your choice, but be sure to add the `.html` extension on it. Another alternative is to manually tell Sublime that this is an HTML document. You can do that by selecting "Plain Text," from the menu on the bottom right of Sublime, and selecting HTML.
 
-Once either of the above two methods have been completed, you will be able to type 'html', followed by **ctrl+Space** on the keyboard, to generate a basic HTML template document.
+Once either of the above two methods have been completed, you will be able to type 'html', followed by `ctrl+space` on the keyboard, to generate a basic HTML template document.
 
 ####**Q: How do I edit multiple lines at the same time in Sublime Text?**
 A: In Microsoft Windows, hold down the **`ctrl`** key on the keyboard while performing a select as you typically do (left mouse button down while moving the mouse over the text you want to select, and then releasing the left mouse button).  Be sure to keep **`ctrl`** down and you can move to another spot within the text and repeat the step with the mouse to select yet another section of text.
