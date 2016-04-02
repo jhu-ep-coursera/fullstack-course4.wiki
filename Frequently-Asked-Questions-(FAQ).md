@@ -4,6 +4,7 @@
   - [Why does `ls` not work in the terminal?](#q-why-does-ls-not-work-in-the-terminal)
   - [What is meant by a ‘path’?](#q-what-is-meant-by-a-path?)
   - [The terminal is saying that it cannot find the path I supplied, what is going on?](#q-the-terminal-is-saying-that-it-cannot-find-the-path-i-supplied-what-is-going-on)
+  - [I followed the instructions to setup my computer as presented in the video, but I am still having problems.  What could be wrong?](#q-i-followed-the-instructions-to-setup-my-computer-as-presented-in-the-video-but-i-am-still-having-problems--what-could-be-wrong)
  - [Sublime Text, browser-sync, and Other Course Tools](#sublime-text-browser-sync-and-other-course-tools)
   - [How do I use the Sublime Text HTML shortcuts demonstrated in the lecture videos?](#q-how-do-i-use-the-sublime-text-html-shortcuts-demonstrated-in-the-lecture-videos)
   - [Sublime text is not auto-completing after I hit `ctrl+space`](#q-sublime-text-is-not-auto-completing-after-i-press-ctrlspace)
@@ -72,8 +73,6 @@ And in Unix and Mac OS X
 
 **NOTE:** Be sure to remember that the slashes slant in different directions for different operating systems.
 
-
-
 ####**Q: The terminal is saying that it cannot find the path I supplied, what is going on?**
 A: When running commands that deal with paths such as `ls` or `dir` it’s important to use the proper path separator symbol. On Unix (Linux and Mac OS X) systems this would be a forward slash `/` and on Windows the path separator is a backslash `\`. So, for example:
 
@@ -87,6 +86,13 @@ The `\` symbol used above on a Mac OS X terminal indicates a line wrap instructi
 
 This same rule applies to Windows but in Windows the backslash `\` should be used.
 
+####**Q: I followed the instructions to setup my computer as presented in the video, but I am still having problems.  What could be wrong?**
+
+A: Keep in mind, that the directions presented in the video assume you have the permissions on your computer's operating system (e.g. Microsoft Windows or Mac OS X) that allow you to install software.  This kind of privilege is often tied to what is known as an administrative account.  If you are trying to perform these installations on your work computer but are unable to do so, not having the proper permissions is likely the problem.  Contact your corporate help desk to see if, first, there is a problem with using your company's resources for the class during appropriate times (e.g. on your lunch break) and if not, if they would be willing to help you install the needed software.
+
+However, even if you are able to successfully install the needed software tools (git, Sublime, NodeJS, browser-sync, etc.) other factors can affect the way those programs operate, possibly explaining some of the errors you are experiencing.  The npm program, used to install browser-sync, requires that your computer can reach a specific site on the internet to download the browser-sync program for installation.  If you are behind a firewall (a program that runs within your network, usually at schools or workplaces, and controls the locations you can reach on the internet), you might experience errors when npm tries to reach the needed location.  Thus, a firewall could also potentially block access to GitHub.  Again, if a permissions problem has been ruled out and your workplace does not mind you using their computer and network for this class, speak to your corporation's network administrator to see if the firewall is the problem.
+
+Lastly, though you may be running the same operating system as that shown in the video and have perfectly followed the instructions, each computer environment can have its own set of unique factors that might be responsible for the problems you are experiencing.  This could be the result of a difference in the path of other installed supporting programs, a difference in the versions of installed supporting programs, or operating system updates that have been installed, to name only a few.  Given the large number of students enrolled in this course, it is not possible for the instructor or the teaching assistants to provide help outside of the recommendations listed above as our time must be spent addressing questions that are within the scope of course content.
 
 ----------
 
