@@ -2,7 +2,7 @@
   - [What is a terminal and how do I open it?](#q-what-is-a-terminal-and-how-do-i-open-it)
   - [What is a command prompt?](#q-what-is-a-command-prompt)
   - [Why does `ls` not work in the terminal?](#q-why-does-ls-not-work-in-the-terminal)
-  - [What is meant by a ‘path’?](#q-what-is-meant-by-a-path?)
+  - [What is meant by a ‘path’?](#q-what-is-meant-by-a-path)
   - [The terminal is saying that it cannot find the path I supplied, what is going on?](#q-the-terminal-is-saying-that-it-cannot-find-the-path-i-supplied-what-is-going-on)
   - [I followed the instructions to setup my computer as presented in the video, but I am still having problems.  What could be wrong?](#q-i-followed-the-instructions-to-setup-my-computer-as-presented-in-the-video-but-i-am-still-having-problems--what-could-be-wrong)
  - [Sublime Text, browser-sync, and Other Course Tools](#sublime-text-browser-sync-and-other-course-tools)
