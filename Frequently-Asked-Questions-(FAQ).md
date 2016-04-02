@@ -86,7 +86,7 @@ The `\` symbol used above on a Mac OS X terminal indicates a line wrap instructi
 
 This same rule applies to Windows but in Windows the backslash `\` should be used.
 
-####**Q: I followed the instructions to setup my computer as presented in the video, but I am still having problems.  What could be wrong?**
+####**Q: I followed the instructions to setup my computer, as presented in the video, but I am still having problems.  What could be wrong?**
 
 A: Keep in mind, that the directions presented in the video assume you have the permissions on your computer's operating system (e.g. Microsoft Windows or Mac OS X) that allow you to install software.  This kind of privilege is often tied to what is known as an administrative account.  If you are trying to perform these installations on your work computer but are unable to do so, not having the proper permissions is likely the problem.  Contact your corporate help desk to see if, first, there is a problem with using your company's resources for the class during appropriate times (e.g. on your lunch break) and if not, if they would be willing to help you install the needed software.
 
