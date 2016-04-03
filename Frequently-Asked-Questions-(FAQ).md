@@ -189,6 +189,10 @@ So, in the location of your HTML files you must also have a stylesheets folder, 
 ###**Lectures and Course Content**
 
 
+####**Q: Where do I download the source code for the class?**
+A: Clone https://github.com/jhu-ep-coursera/fullstack-course4.
+
+
 ####**Q: In the lecture videos, Yaakov downloads and installs git version 2.6.3, do I need that exact version?**
 A: We recommend any version of git equal to or greater than that which Yaakov uses.
 
