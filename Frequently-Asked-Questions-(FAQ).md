@@ -15,7 +15,7 @@
  - [HTML, CSS, and JavaScript](#html-css-and-javascript)
   - [My CSS is not loading for my web page, what is wrong?](#q--my-css-is-not-loading-for-my-web-page-what-is-wrong)
  - [Lectures and Course Content](#lectures-and-course-content)
- - [Where can I download the source code and lecture notes for the class?](#q-where-can-i-download-the-source-code-and-lecture-notes-for-the-class)
+  - [Where can I download the source code and lecture notes for the class?](#q-where-can-i-download-the-source-code-and-lecture-notes-for-the-class)
   - [In the lecture videos, Yaakov downloads and installs git version 2.6.3, do I need that exact version?](#q-in-the-lecture-videos-yaakov-downloads-and-installs-git-version-263-do-i-need-that-exact-version)
   - [Why are the lecture videos streaming in low quality?](#q-why-are-the-lecture-videos-streaming-in-low-quality)
 
