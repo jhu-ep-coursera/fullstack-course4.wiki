@@ -15,6 +15,7 @@
  - [HTML, CSS, and JavaScript](#html-css-and-javascript)
   - [My CSS is not loading for my web page, what is wrong?](#q--my-css-is-not-loading-for-my-web-page-what-is-wrong)
  - [Lectures and Course Content](#lectures-and-course-content)
+ - [Where can I download the source code and lecture notes for the class?](#q-where-can-i-download-the-source-code-and-lecture-notes-for-the-class)
   - [In the lecture videos, Yaakov downloads and installs git version 2.6.3, do I need that exact version?](#q-in-the-lecture-videos-yaakov-downloads-and-installs-git-version-263-do-i-need-that-exact-version)
   - [Why are the lecture videos streaming in low quality?](#q-why-are-the-lecture-videos-streaming-in-low-quality)
 
@@ -189,8 +190,10 @@ So, in the location of your HTML files you must also have a stylesheets folder, 
 ###**Lectures and Course Content**
 
 
-####**Q: Where do I download the source code for the class?**
-A: Clone https://github.com/jhu-ep-coursera/fullstack-course4.
+####**Q: Where can I download the source code and lecture notes for the class?**
+A: All course content can be retrieved from the course's git repository.  Run the following command at the command line:
+
+`git clone https://github.com/jhu-ep-coursera/fullstack-course4.git`
 
 
 ####**Q: In the lecture videos, Yaakov downloads and installs git version 2.6.3, do I need that exact version?**
