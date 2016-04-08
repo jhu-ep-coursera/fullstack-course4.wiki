@@ -14,6 +14,7 @@
   - [Why am I seeing “Please tell me who you are” when trying to commit to git?](#q-why-am-i-seeing-please-tell-me-who-you-are-when-trying-to-commit-to-git)
  - [HTML, CSS, and JavaScript](#html-css-and-javascript)
   - [My CSS is not loading for my web page, what is wrong?](#q--my-css-is-not-loading-for-my-web-page-what-is-wrong)
+  - [I am using a responsive framework, and when I add the margins to the `div` elements, they flow beneath each other upon resizing the page. What am I doing wrong?](#q--i-am-using-a-responsive-framework-but-when-i-add-the-margins-to-the-div-elements-they-flow-beneath-each-other-upon-resizing-the-page-what-am-i-doing-wrong)
  - [Lectures and Course Content](#lectures-and-course-content)
   - [Where can I download the source code and lecture notes for the class?](#q-where-can-i-download-the-source-code-and-lecture-notes-for-the-class)
   - [In the lecture videos, Yaakov downloads and installs git version 2.6.3, do I need that exact version?](#q-in-the-lecture-videos-yaakov-downloads-and-installs-git-version-263-do-i-need-that-exact-version)
@@ -183,6 +184,26 @@ A:  Be sure you have uploaded your .css files to your GitHub gh-pages branch and
 
 So, in the location of your HTML files you must also have a stylesheets folder, and, inside of it, a styles.css file, in order for your browser to successfully load it.
 
+
+####**Q:  I am using a responsive framework, but when I add the margins to the `div` elements, they flow beneath each other upon resizing the page. What am I doing wrong?**
+
+One way to take care of this problem is to ensure the margins do not fight with the width.  To do this, create a dedicated `div` to hold the other `div` elements that make up your sections.  That is, be sure this dedicated `div` is not one of the the same `div` elements used for your sections. Essentially, this dedicated `div` will be responsible for controlling responsiveness while containing the `div`s for the sections within it.
+
+Below is an example of some code, organized as explained above:
+
+    <div class="row">
+       <div class="col-lg-4 col-md-6">
+          <div class="section">
+             <h2 class="chicken">Chicken</h2>
+             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Totam, molestias, cumque! Odio illum quisquam sint porro exercitationem natus in consectetur blanditiis sunt, dolor aliquam magnam necessitatibus nobis mollitia quo obcaecati!</p>
+          </div>
+       </div>
+    </div>
+
+
+Notice how the `<div class="section">...</div>` are wrapped within the `<div class="col-lg-4 col-md-6">`, to which reactive columns and widths are applied.
+
+At this point, be sure your CSS styles are applied to the correct divs to be sure you are styling the sections properly.
 
 ----------
 
