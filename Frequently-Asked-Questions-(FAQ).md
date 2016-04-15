@@ -1,20 +1,23 @@
- - [Computer and Environment Setup](#Computer%20and%20Environment%20Setup)
+## Computer and Environment Setup
   - [What is a terminal and how do I open it?](#q-what-is-a-terminal-and-how-do-i-open-it)
   - [What is a command prompt?](#q-what-is-a-command-prompt)
   - [Why does `ls` not work in the terminal?](#q-why-does-ls-not-work-in-the-terminal)
   - [What is meant by a ‘path’?](#q-what-is-meant-by-a-path)
   - [The terminal is saying that it cannot find the path I supplied, what is going on?](#q-the-terminal-is-saying-that-it-cannot-find-the-path-i-supplied-what-is-going-on)
   - [I followed the instructions to setup my computer as presented in the video, but I am still having problems.  What could be wrong?](#q-i-followed-the-instructions-to-setup-my-computer-as-presented-in-the-video-but-i-am-still-having-problems--what-could-be-wrong)
- - [Sublime Text, browser-sync, and Other Course Tools](#sublime-text-browser-sync-and-other-course-tools)
+
+##Sublime Text, browser-sync, and Other Course Tools
   - [How do I use the Sublime Text HTML shortcuts demonstrated in the lecture videos?](#q-how-do-i-use-the-sublime-text-html-shortcuts-demonstrated-in-the-lecture-videos)
   - [Sublime text is not auto-completing after I hit `ctrl+space`](#q-sublime-text-is-not-auto-completing-after-i-press-ctrlspace)
   - [How do I edit multiple lines at the same time in Sublime Text?](#q-how-do-i-edit-multiple-lines-at-the-same-time-in-sublime-text)
   - [What Sublime Text packages or extensions or plugins does Yaakov use in the Lecture videos?](#q-what-sublime-text-packages-or-extensions-or-plugins-does-yaakov-use-in-the-lecture-videos)
   - [I’m making changes to my CSS and JavaScript and also running browser-sync, why aren’t my changes showing up in the browser?](#q-im-making-changes-to-my-css-and-javascript-and-also-running-browser-sync-why-arent-my-changes-showing-up-in-the-browser)
- - [Git](#git)
+
+##Git
   - [While typing in my password during an attempt to push files to GitHub, nothing is showing up while I type.  What is going on?](#q-while-typing-in-my-password-during-an-attempt-to-push-files-to-github-nothing-is-showing-up-while-i-type--what-is-going-on)
   - [Why am I seeing “Please tell me who you are” when trying to commit to git?](#q-why-am-i-seeing-please-tell-me-who-you-are-when-trying-to-commit-to-git)
- - [HTML, CSS, and JavaScript](#html-css-and-javascript)
+
+##HTML, CSS, and JavaScript
   - [My CSS is not loading for my web page, what is wrong?](#q--my-css-is-not-loading-for-my-web-page-what-is-wrong)
   - [I am using a responsive framework, and when I add the margins to the `div` elements, they flow beneath each other upon resizing the page. What am I doing wrong?](#q--i-am-using-a-responsive-framework-but-when-i-add-the-margins-to-the-div-elements-they-flow-beneath-each-other-upon-resizing-the-page-what-am-i-doing-wrong)
  - [Lectures and Course Content](#lectures-and-course-content)
@@ -22,7 +25,9 @@
   - [In the lecture videos, Yaakov downloads and installs git version 2.6.3, do I need that exact version?](#q-in-the-lecture-videos-yaakov-downloads-and-installs-git-version-263-do-i-need-that-exact-version)
   - [Why are the lecture videos streaming in low quality?](#q-why-are-the-lecture-videos-streaming-in-low-quality)
 
-###**Computer and Environment Setup**
+***
+
+###Computer and Environment Setup
 
 ####**Q: What is a terminal and how do I open it?**
 A: Most users of modern operating systems are familiar with clicking on icons to start programs or to copy and delete files.  A terminal (or shell) is a program that comes with your operating system but allows a user to enter textual commands to perform computing tasks, rather than interacting with icons.  The terminal provides what is known as the command line interface, where commands are submitted at a command prompt.
