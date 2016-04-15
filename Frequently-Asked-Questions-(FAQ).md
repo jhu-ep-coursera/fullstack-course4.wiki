@@ -126,16 +126,17 @@ A: In Microsoft Windows, hold down the **`ctrl`** key on the keyboard while perf
 
 ####**Q: What Sublime Text packages or extensions or plugins does Yaakov use in the Lecture videos?**
 A: Here is the list of Sublime packages that I was using when recording the lectures:
-* AngularJS
-* CSS Extended Completions
-* Emmet
-* Git
-* GitGutter
-* Gutter Color
-* Highlight
-* HTML-CSS-JS Prettify
-* Package Control
-* SideBarEnhancements
+* Install this FIRST: [Package Control](https://packagecontrol.io/packages/Package%20Control),
+  then install everything else using Package Control
+* [AngularJS](https://packagecontrol.io/packages/AngularJS)
+* [CSS Extended Completions](https://packagecontrol.io/packages/CSS%20Extended%20Completions)
+* [Emmet](https://packagecontrol.io/packages/Emmet)
+* [Git](https://packagecontrol.io/packages/Git)
+* [GitGutter](https://packagecontrol.io/packages/GitGutter)
+* [Gutter Color](https://packagecontrol.io/packages/Gutter%20Color)
+* [Highlight](https://packagecontrol.io/packages/Highlight)
+* [HTML-CSS-JS Prettify](https://packagecontrol.io/packages/HTML-CSS-JS%20Prettify)
+* [SideBarEnhancements](https://packagecontrol.io/packages/SideBarEnhancements)
 
 
 ####**Q: I’m making changes to my CSS and JavaScript and also running browser-sync, why aren’t my changes showing up in the browser?**
