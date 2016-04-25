@@ -144,6 +144,8 @@ A: Here is the list of Sublime packages that I was using when recording the lect
 * [HTML-CSS-JS Prettify](https://packagecontrol.io/packages/HTML-CSS-JS%20Prettify)
 * [SideBarEnhancements](https://packagecontrol.io/packages/SideBarEnhancements)
 
+The Sublime Text theme I am using is Monokai. It comes with Sublime Text by default.
+
 
 ####**Q: I’m making changes to my CSS and JavaScript and also running browser-sync, why aren’t my changes showing up in the browser?**
 A: If the following command was run:
