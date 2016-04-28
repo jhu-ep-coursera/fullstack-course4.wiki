@@ -195,6 +195,15 @@ Use the commands that the error message suggests to set this up one time. For ex
     [Bob@Coursera ~]$ git config --global user.name "Bob Sponge"
     [Bob@Coursera ~]$ git config --global user.email "bob.sponge@email.com"
 
+####**Q: What GitHub URL do I use to access my site?**
+A: Before you can view your site on GitHub, your code (HTML, CSS, and JS files) as well as any supporting assets (images) need to be committed to the `gh-pages` branch in GitHub.  Once all resources are checked in, and assuming there are no errors on your page, you can visit your site by accessing a URL formatted as such:
+
+http://yourgihubid.github.io/repository-name/module2-solution.
+
+Be sure to replace 'yourgithubid' with your unique GitHub ID, and the repository-name with the one you chose to use for the project.  Similarly, module2-solution needs to be replaced with the folder in which your solution has been placed.
+
+
+**NOTE:** If you commit to the master branch, your website will not be displayed and will get a "404 Page Not Found" error instead.
 
 ----------
 
