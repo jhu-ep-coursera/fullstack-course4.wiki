@@ -244,7 +244,7 @@ At this point, be sure your CSS styles are applied to the correct divs to be sur
 
 ###**Lectures and Course Content**
 
-####**Q:How do I upgrade to receive a certificate or specialization upon completion?**
+####**Q: How do I upgrade to receive a certificate or specialization upon completion?**
 
 A: In the menu on left-hand side of the course's Coursera page, [HTML, CSS, and Javascript for Web Developers](https://www.coursera.org/learn/html-css-javascript-for-web-developers/home/welcome) select "Course Info".  At the top left portion of the Course Info page, click the "Upgrade" button.  This will give the option to purchase the specialization track or this course's certificate track.
 
