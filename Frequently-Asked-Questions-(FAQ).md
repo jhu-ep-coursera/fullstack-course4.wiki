@@ -247,7 +247,7 @@ At this point, be sure your CSS styles are applied to the correct divs to be sur
 
 ####**Q: How do I upgrade to receive a certificate or specialization upon completion?**
 
-A: In the menu on left-hand side of the course's Coursera page, [HTML, CSS, and Javascript for Web Developers](https://www.coursera.org/learn/html-css-javascript-for-web-developers/home/welcome) select "Course Info".  At the top left portion of the Course Info page, click the "Upgrade" button.  This will give the option to purchase the specialization track or this course's certificate track.
+A: In the menu on left-hand side of the course's Coursera page, [HTML, CSS, and Javascript for Web Developers](https://www.coursera.org/learn/html-css-javascript-for-web-developers/home/welcome) select "Course Info".  At the top right portion of the "Course Info" page, click the "Upgrade" button.  This will give the option to purchase the specialization track or this course's certificate track.
 
 ####**Q: Where can I download the source code and lecture notes for the class?**
 A: All course content can be retrieved from the course's git repository.  Run the following command at the command line:
