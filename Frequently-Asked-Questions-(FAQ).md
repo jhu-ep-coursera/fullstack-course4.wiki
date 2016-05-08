@@ -21,7 +21,7 @@
 ##HTML, CSS, and JavaScript
   - [My CSS is not loading for my web page, what is wrong?](#q--my-css-is-not-loading-for-my-web-page-what-is-wrong)
   - [I am using a responsive framework, and when I add the margins to the `div` elements, they flow beneath each other upon resizing the page. What am I doing wrong?](#q--i-am-using-a-responsive-framework-but-when-i-add-the-margins-to-the-div-elements-they-flow-beneath-each-other-upon-resizing-the-page-what-am-i-doing-wrong)
-  - [When viewing my page in tablet mode (narrower screen width), my 'nav' button does not work.  What is wrong?]()
+  - [When viewing my page in tablet mode (narrower screen width), my 'nav' button does not work.  What is wrong?](#q-when-viewing-my-page-in-tablet-mode-narrower-screen-width-my-nav-button-does-not-work--what-is-wrong)
 
 ##Lectures and Course Content
   - [How do I upgrade to receive a certificate or specialization upon completion?](#q-how-do-i-upgrade-to-receive-a-certificate-or-specialization-upon-completion)
@@ -243,6 +243,7 @@ At this point, be sure your CSS styles are applied to the correct divs to be sur
 
 
 ####**Q: When viewing my page in tablet mode (narrower screen width), my 'nav' button does not work.  What is wrong?**
+
 A: Be sure that you have included two necessary files in your HTML file **BEFORE** the inclusion of the Bootstrap JavaScript file.  The two files needed are jquery.js and jquery-ui.js, and Bootstrap depends upon functions defined inside of them, for it to work properly.
 ----------
 
