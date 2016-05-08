@@ -221,7 +221,7 @@ A:  Be sure you have uploaded your .css files to your GitHub gh-pages branch and
 So, in the location of your HTML files you must also have a stylesheets folder, and, inside of it, a styles.css file, in order for your browser to successfully load it.
 
 
-####**Q:  I am using a responsive framework, but when I add the margins to the `div` elements, they flow beneath each other upon resizing the page. What am I doing wrong?**
+####**Q: I am using a responsive framework, but when I add the margins to the `div` elements, they flow beneath each other upon resizing the page. What am I doing wrong?**
 
 One way to take care of this problem is to ensure the margins do not fight with the width.  To do this, create a dedicated `div` to hold the other `div` elements that make up your sections.  That is, be sure this dedicated `div` is not one of the the same `div` elements used for your sections. Essentially, this dedicated `div` will be responsible for controlling responsiveness while containing the `div`s for the sections within it.
 
@@ -244,7 +244,7 @@ At this point, be sure your CSS styles are applied to the correct divs to be sur
 
 ####**Q: When viewing my page in tablet mode (narrower screen width), my 'nav' button does not work.  What is wrong?**
 
-A: Be sure that you have included two necessary files in your HTML file **BEFORE** the inclusion of the Bootstrap JavaScript file.  The two files needed are jquery.js and jquery-ui.js, and Bootstrap depends upon functions defined inside of them, for it to work properly.
+A: Be sure that you have included two necessary files in your HTML file BEFORE the inclusion of the Bootstrap JavaScript file.  The two files needed are jquery.js and jquery-ui.js, and Bootstrap depends upon functions defined inside of them, for it to work properly.
 ----------
 
 
