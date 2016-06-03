@@ -28,6 +28,7 @@
   - [Where can I download the source code and lecture notes for the class?](#q-where-can-i-download-the-source-code-and-lecture-notes-for-the-class)
   - [In the lecture videos, Yaakov downloads and installs git version 2.6.3, do I need that exact version?](#q-in-the-lecture-videos-yaakov-downloads-and-installs-git-version-263-do-i-need-that-exact-version)
   - [Why are the lecture videos streaming in low quality?](#q-why-are-the-lecture-videos-streaming-in-low-quality)
+  - [My quiz is not graded correctly! or Graded quiz shows wrong answer as correct answer!](#q-my-quiz-is-not-graded-correctly-or-graded-quiz-shows-wrong-answer-as-correct-answer)
 
 ***
 
@@ -273,3 +274,15 @@ A: All course videos were recorded in HD (high definition) quality.
 If you are experiencing poor video quality it is likely due to the limitations in speed of your internet provider or a slow network due to congestion.  Often, servers that host video content, like Coursera, will reduce the quality of the stream if a limited speed is detected.  This is to ensure that the video can still be watched while not making the viewer wait for large amounts of data to load on a slower connection.
 
 You can try manually adjusting the quality yourself by clicking on the gear icon attached to the control panel of the video.  Further, videos can be downloaded and watched later, so you do not have to wait for a stream.
+
+####**Q: My quiz is not graded correctly! or Graded quiz shows wrong answer as correct answer!**
+A: Since at this point all the quizzes in the course have been taken by thousands of students, it's unlikely that there is actually something wrong with the quiz in question. It's much more likely that you either didn't answer the questions correctly. EVEN MORE likely is that you misunderstood the way Coursera presents correct answers to you. This happens all the the time and is due to the confusing way Coursera marks answers as correct or incorrect.
+
+For example, if there is a multiple choice question, Coursera will mark an unchecked answer CORRECT RESPONSE if that answer was NOT supposed to be chosen:
+![Correct Quiz Response Screenshot](http://jhu-ep-coursera.github.io/fullstack-course4/wiki-images/CorrectQuizResponse.png)
+Note how Coursera marked the first answer, which was NOT selected by the student. It was marked CORRECT RESPONSE. What it means to communicate is that your LACK OF RESPONSE was correct on that answer.
+
+On the other hand, if you don't select an answer that's supposed to be selected, it will mark it as INCORRECT RESPONSE, i.e., your LACK OF RESPONSE on that answer was incorrect. For example:
+![Incorrect Quiz Response Screenshot](http://jhu-ep-coursera.github.io/fullstack-course4/wiki-images/IncorrectQuizResponse.png)
+
+Lastly, if you still think that's something is wrong with the quiz or you don't understand why it's failing you, please try to take a screenshot of the your GRADED quiz and post it to the corresponding Week forum, asking your fellow students for help.
