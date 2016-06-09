@@ -29,7 +29,7 @@
   - [In the lecture videos, Yaakov downloads and installs git version 2.6.3, do I need that exact version?](#q-in-the-lecture-videos-yaakov-downloads-and-installs-git-version-263-do-i-need-that-exact-version)
   - [Why are the lecture videos streaming in low quality?](#q-why-are-the-lecture-videos-streaming-in-low-quality)
   - [My quiz is not graded correctly! or Graded quiz shows wrong answer as correct answer!](#q-my-quiz-is-not-graded-correctly-or-graded-quiz-shows-wrong-answer-as-correct-answer)
-  - [I am getting `XMLHttpRequest cannot load file:///somepath` error. What am I doing wrong?](#q-i-am-getting-xmlhttprequest-cannot-load-file-error-what-am-i-doing-wrong)
+  - [I am getting `XMLHttpRequest cannot load file:///somepath` error. What am I doing wrong?](#q-i-am-getting-xmlhttprequest-cannot-load-filesomepath-error-what-am-i-doing-wrong)
 
 ***
 
