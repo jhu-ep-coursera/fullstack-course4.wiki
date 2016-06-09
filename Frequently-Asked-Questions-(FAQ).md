@@ -29,6 +29,7 @@
   - [In the lecture videos, Yaakov downloads and installs git version 2.6.3, do I need that exact version?](#q-in-the-lecture-videos-yaakov-downloads-and-installs-git-version-263-do-i-need-that-exact-version)
   - [Why are the lecture videos streaming in low quality?](#q-why-are-the-lecture-videos-streaming-in-low-quality)
   - [My quiz is not graded correctly! or Graded quiz shows wrong answer as correct answer!](#q-my-quiz-is-not-graded-correctly-or-graded-quiz-shows-wrong-answer-as-correct-answer)
+  - [I am getting `XMLHttpRequest cannot load file:///somepath` error. What am I doing wrong?](#q-i-am-getting-xmlhttprequest-cannot-load-file-error-what-am-i-doing-wrong)
 
 ***
 
@@ -286,3 +287,10 @@ On the other hand, if you don't select an answer that's supposed to be selected,
 ![Incorrect Quiz Response Screenshot](http://jhu-ep-coursera.github.io/fullstack-course4/wiki-images/IncorrectQuizResponse.png)
 
 Lastly, if you still think that's something is wrong with the quiz or you don't understand why it's failing you, please try to take a screenshot of the your GRADED quiz and post it to the corresponding Week forum, asking your fellow students for help.
+
+####**Q: I am getting `XMLHttpRequest cannot load file:///somepath` error. What am I doing wrong?
+A: `XMLHttpRequest` signifies an Ajax request that your code is attempting to make through the browser. Most, if not all, browsers do **not** support Ajax requests made through the `file` protocol, which is what `file:///somepath` specifies. 
+
+In order for your Ajax request to work you need to serve your web site to the browser through a server. You can deploy it on GitHub as explained in Module 1 to solve the issue. However, the **easiest** way of having a server while your are developing is to get a local one on your machine. This is why we pretty much always using Browser Sync. Browser Sync, among other things, provides a local server option. So, simply navigate to the root directory of your web site on your machine (either through terminal on Mac/Linux or through CMD on Windows) and execute:
+`browser-sync start --server --directory --files "**/*"`
+Of course, this assumes you installed browser-sync as was instructed in Module 1.
