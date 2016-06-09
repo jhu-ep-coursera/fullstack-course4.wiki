@@ -289,7 +289,7 @@ On the other hand, if you don't select an answer that's supposed to be selected,
 Lastly, if you still think that's something is wrong with the quiz or you don't understand why it's failing you, please try to take a screenshot of the your GRADED quiz and post it to the corresponding Week forum, asking your fellow students for help.
 
 ####**Q: I am getting `XMLHttpRequest cannot load file:///somepath` error. What am I doing wrong?
-A: `XMLHttpRequest` signifies an Ajax request that your code is attempting to make through the browser. Most, if not all, browsers do **not** support Ajax requests made through the `file` protocol, which is what `file:///somepath` specifies. 
+A: `XMLHttpRequest` signifies an Ajax request that your code is attempting to make through the browser. Most, if not all, browsers do **not** support Ajax requests made through the `file` protocol, which is what `file:///somepath` specifies. Instead, the browser expects an HTTP protocol, which looks like `http://somepath`.
 
 In order for your Ajax request to work you need to serve your web site to the browser through a server. You can deploy it on GitHub as explained in Module 1 to solve the issue. However, the **easiest** way of having a server while your are developing is to get a local one on your machine. This is why we pretty much always using Browser Sync. Browser Sync, among other things, provides a local server option. So, simply navigate to the root directory of your web site on your machine (either through terminal on Mac/Linux or through CMD on Windows) and execute:
 `browser-sync start --server --directory --files "**/*"`
