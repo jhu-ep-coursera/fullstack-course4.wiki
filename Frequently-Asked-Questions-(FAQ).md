@@ -286,7 +286,7 @@ Note how Coursera marked the first answer, which was NOT selected by the student
 On the other hand, if you don't select an answer that's supposed to be selected, it will mark it as INCORRECT RESPONSE, i.e., your LACK OF RESPONSE on that answer was incorrect. For example:
 ![Incorrect Quiz Response Screenshot](http://jhu-ep-coursera.github.io/fullstack-course4/wiki-images/IncorrectQuizResponse.png)
 
-Lastly, if you still think that's something is wrong with the quiz or you don't understand why it's failing you, please try to take a screenshot of the your GRADED quiz and post it to the corresponding Week forum, asking your fellow students for help.
+Lastly, **if you still think that's something is wrong with the quiz** or you don't understand why it's failing you, please try to take a screenshot of the your GRADED quiz and post it to the corresponding Week forum, asking your fellow students for help.
 
 ####**Q: I am getting `XMLHttpRequest cannot load file:///somepath` error. What am I doing wrong?
 A: `XMLHttpRequest` signifies an Ajax request that your code is attempting to make through the browser. Most, if not all, browsers do **not** support Ajax requests made through the `file` protocol, which is what `file:///somepath` specifies. Instead, the browser expects an HTTP protocol, which looks like `http://somepath`.
