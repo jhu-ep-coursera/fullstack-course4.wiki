@@ -39,7 +39,7 @@
 A: Most users of modern operating systems are familiar with clicking on icons to start programs or to copy and delete files.  A terminal (or shell) is a program that comes with your operating system but allows a user to enter textual commands to perform computing tasks, rather than interacting with icons.  The terminal provides what is known as the command line interface, where commands are submitted at a command prompt.
 
 **For Microsoft Windows the terminal can be run by following these instructions:**
-On the keyboard, type  ![Windows Logo Key](http://res1.windows.microsoft.com/resbox/en/6.4/main/851aefc6-d9e7-41b6-a160-2a5e45499b33_17.png) + `r` at the same time.
+On the keyboard, type  `⊞ Win` + `r` at the same time.
 
 1. In the Open: field type **cmd** followed by pressing the `enter` key.
 2. A window with a black background, titled _Command Prompt_, should now be visible.  In Microsoft Windows, the terminal program is also referred to as the _Command Prompt_.
