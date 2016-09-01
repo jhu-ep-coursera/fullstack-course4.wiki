@@ -17,6 +17,7 @@
   - [While typing in my password during an attempt to push files to GitHub, nothing is showing up while I type.  What is going on?](#q-while-typing-in-my-password-during-an-attempt-to-push-files-to-github-nothing-is-showing-up-while-i-type--what-is-going-on)
   - [Why am I seeing “Please tell me who you are” when trying to commit to git?](#q-why-am-i-seeing-please-tell-me-who-you-are-when-trying-to-commit-to-git)
   - [What GitHub URL do I use to access my site?](#q-what-github-url-do-i-use-to-access-my-site)
+  - [Where is the link to clone the repository on GitHub? The page looks different than what is shown in the video.](#q-where-is-the-link-to-clone-the-repository-on-GitHub-The-page-looks-different-than-what-is-shown-in-the-video)
 
 ##HTML, CSS, and JavaScript
   - [My CSS is not loading for my web page, what is wrong?](#q--my-css-is-not-loading-for-my-web-page-what-is-wrong)
@@ -92,7 +93,7 @@ And in Unix and Mac OS X
 A: When running commands that deal with paths such as `ls` or `dir` it’s important to use the proper path separator symbol. On Unix (Linux and Mac OS X) systems this would be a forward slash `/` and on Windows the path separator is a backslash `\`. So, for example:
 
     [Bob@Coursera ~]$ ls site\
-    > 
+    >
 
 The `\` symbol used above on a Mac OS X terminal indicates a line wrap instructing the terminal to anticipate more text to be include in the current command, but on the  next line. Rather than using the `\` replace this with `/` to print the listing of files under site:
 
@@ -117,7 +118,7 @@ Lastly, though you may be running the same operating system as that shown in the
 
 ####**Q: How do I use the Sublime Text HTML shortcuts demonstrated in the lecture videos?**
 A: These shortcuts require the Emmet plugin: https://packagecontrol.io/packages/Emmet.  Be sure to follow the directions provided with Emmet to ensure it is property installed and ready to use with Sublime Text.
- 
+
 Examples on how to use Emmet are as follows (**NOTE:** The => is only used to map the typed text example to the result.  You do not need to type the => or the text shown after it):
 
     Type       to get       
@@ -161,10 +162,10 @@ Then browser-sync will only reload changes made in that current path. For exampl
 
     [Bob@Coursera ~]$ ls -R site/
     css		index.html	js
-    
+
     site//css:
     default.css
-    
+
     site//js:
     myscript.js
 
@@ -209,6 +210,13 @@ Be sure to replace 'yourgithubid' with your unique GitHub ID, and the repository
 
 
 **NOTE:** If you commit to the master branch, your website will not be displayed and will get a "404 Page Not Found" error instead.
+
+####**Q: Where is the link to clone the repository on GitHub? The page looks different than what is shown in the video.**
+Yes, GitHub has slightly changed their user interface since the video was recorded. Here is where you find that link now:
+![GitHub clone link location](images/GitHubCloneOrDownloadButton.png)
+
+Click that green button and you'll have a choice to either download all of the code as a zip file or copy the link for cloning with git:
+![Select cope of clone location](images/GitHubCopyCloneLink.png)
 
 ----------
 
@@ -291,7 +299,7 @@ Lastly, **if you still think that's something is wrong with the quiz** or you do
 ####**Q: I am getting `XMLHttpRequest cannot load file:///somepath` error. What am I doing wrong?
 A: `XMLHttpRequest` signifies an Ajax request that your code is attempting to make through the browser. Most, if not all, browsers do **not** support Ajax requests made through the `file` protocol, which is what `file:///somepath` specifies. Instead, the browser expects an HTTP protocol, which looks like `http://somepath`.
 
-In order for your Ajax request to work you need to serve your web site to the browser through a server. You can deploy it on GitHub as explained in Module 1 to solve the issue. However, the **easiest** way of having a server while your are developing is to get a local one on your machine. This is why we are pretty much always using Browser Sync. 
+In order for your Ajax request to work you need to serve your web site to the browser through a server. You can deploy it on GitHub as explained in Module 1 to solve the issue. However, the **easiest** way of having a server while your are developing is to get a local one on your machine. This is why we are pretty much always using Browser Sync.
 
 Browser Sync, among other things, provides a local server option. So, simply navigate to the root directory of your web site on your machine (either through terminal program on Mac/Linux or through CMD program on Windows) and execute the following command:
 
