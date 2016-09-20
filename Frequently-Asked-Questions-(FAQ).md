@@ -23,7 +23,7 @@
   - [My CSS is not loading for my web page, what is wrong?](#q--my-css-is-not-loading-for-my-web-page-what-is-wrong)
   - [I am using a responsive framework, and when I add the margins to the `div` elements, they flow beneath each other upon resizing the page. What am I doing wrong?](#q-i-am-using-a-responsive-framework-but-when-i-add-the-margins-to-the-div-elements-they-flow-beneath-each-other-upon-resizing-the-page-what-am-i-doing-wrong)
   - [When viewing my page in tablet mode (narrower screen width), my 'nav' button does not work.  What is wrong?](#q-when-viewing-my-page-in-tablet-mode-narrower-screen-width-my-nav-button-does-not-work--what-is-wrong)
-  - [My hamburger button does not show up in the mobile view. Even though it shows up, when I click on it, the drop-down menu does not appear. What is wrong?](#my-hamburger-button-does-not-show-up-in-the-mobile-view-even-though-it-shows-up-when-i-click-on-it-the-drop-down-menu-does-not-appear-what-is-wrong)
+  - [My hamburger button does not show up in the mobile view. Even though it shows up, when I click on it, the drop-down menu does not appear. What is wrong?](#q-my-hamburger-button-does-not-show-up-in-the-mobile-view-even-though-it-shows-up-when-i-click-on-it-the-drop-down-menu-does-not-appear-what-is-wrong)
 
 ##Lectures and Course Content
   - [How do I upgrade to receive a certificate or specialization upon completion?](#q-how-do-i-upgrade-to-receive-a-certificate-or-specialization-upon-completion)
