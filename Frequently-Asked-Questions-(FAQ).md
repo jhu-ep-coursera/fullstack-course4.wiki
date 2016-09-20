@@ -23,6 +23,7 @@
   - [My CSS is not loading for my web page, what is wrong?](#q--my-css-is-not-loading-for-my-web-page-what-is-wrong)
   - [I am using a responsive framework, and when I add the margins to the `div` elements, they flow beneath each other upon resizing the page. What am I doing wrong?](#q-i-am-using-a-responsive-framework-but-when-i-add-the-margins-to-the-div-elements-they-flow-beneath-each-other-upon-resizing-the-page-what-am-i-doing-wrong)
   - [When viewing my page in tablet mode (narrower screen width), my 'nav' button does not work.  What is wrong?](#q-when-viewing-my-page-in-tablet-mode-narrower-screen-width-my-nav-button-does-not-work--what-is-wrong)
+  - [My hamburger button does not show up. Even though it shows up, when I click on it in the mobile view, the drop-down menu does not appear. What is wrong?](#q-my-hamburger-button-does-not-show-up-even-though-it-shows-up-when-i-click-on-it-in-the-mobile-view-the-drop-down-menu-does-not-appear-what-is-wrong)
 
 ##Lectures and Course Content
   - [How do I upgrade to receive a certificate or specialization upon completion?](#q-how-do-i-upgrade-to-receive-a-certificate-or-specialization-upon-completion)
@@ -212,7 +213,7 @@ Be sure to replace 'yourgithubid' with your unique GitHub ID, and the repository
 **NOTE:** If you commit to the master branch, your website will not be displayed and will get a "404 Page Not Found" error instead.
 
 ####**Q: Where is the link to clone the repository on GitHub? The page looks different than what is shown in the video.**
-Yes, GitHub has slightly changed their user interface since the video was recorded. Here is where you find that link now:
+A: Yes, GitHub has slightly changed their user interface since the video was recorded. Here is where you find that link now:
 ![GitHub clone link location](images/GitHubCloneOrDownloadButton.png)
 
 Click that green button and you'll have a choice to either download all of the code as a zip file or copy the link for cloning with git:
@@ -233,7 +234,7 @@ So, in the location of your HTML files you must also have a stylesheets folder, 
 
 ####**Q: I am using a responsive framework, but when I add the margins to the `div` elements, they flow beneath each other upon resizing the page. What am I doing wrong?**
 
-One way to take care of this problem is to ensure the margins do not fight with the width.  To do this, create a dedicated `div` to hold the other `div` elements that make up your sections.  That is, be sure this dedicated `div` is not one of the the same `div` elements used for your sections. Essentially, this dedicated `div` will be responsible for controlling responsiveness while containing the `div`s for the sections within it.
+A: One way to take care of this problem is to ensure the margins do not fight with the width.  To do this, create a dedicated `div` to hold the other `div` elements that make up your sections.  That is, be sure this dedicated `div` is not one of the the same `div` elements used for your sections. Essentially, this dedicated `div` will be responsible for controlling responsiveness while containing the `div`s for the sections within it.
 
 Below is an example of some code, organized as explained above:
 
@@ -255,6 +256,18 @@ At this point, be sure your CSS styles are applied to the correct divs to be sur
 ####**Q: When viewing my page in tablet mode (narrower screen width), my 'nav' button does not work.  What is wrong?**
 
 A: Be sure that you have included two necessary files in your HTML file BEFORE the inclusion of the Bootstrap JavaScript file.  The two files needed are jquery.js and jquery-ui.js, and Bootstrap depends upon functions defined inside of them, for it to work properly.
+
+####**Q: My hamburger button does not show up. Even though it shows up, when I click on it in the mobile view, the drop-down menu does not appear. What is wrong?**
+
+A: There are a couple reasons for this.
+
+First, make sure that you have included the jQuery.js and bootstrap.js (or bootstrap.min.js) in your HTML file, *in order*. Also, make sure you actually have these two JavaScript files in your js directory and they are referenced correctly.
+
+Second, jQuery 3.0+ is known as buggy when used with the bootstrap version we use in the lectures. You are advised to use the same jQuery version as that is used in the class (jquery-1.11.3.min.js or jquery-2.1.4.min.js). You can get a copy from any of the latter example code folders in the course repo. For example,
+
+https://github.com/jhu-ep-coursera/fullstack-course4/tree/master/examples/Lecture29/after/js
+
+Lastly, you have to use the `navbar-toggle` class right! This includes setting up `data-toggle` and `data-target` correctly. Refer to the related lectures for more info.
 
 ----------
 
