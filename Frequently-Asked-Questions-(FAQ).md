@@ -261,7 +261,7 @@ A: Be sure that you have included two necessary files in your HTML file BEFORE t
 
 A: There are a couple reasons for this.
 
-First, make sure that you have included the jQuery.js and bootstrap.js (or bootstrap.min.js) in your HTML file, *in order*. Also, make sure you actually have these two JavaScript files in your js directory and they are referenced correctly.
+First, make sure that you have included jQuery.js and bootstrap.js (or bootstrap.min.js) in your HTML file, *in order*. Also, make sure you actually have these two JavaScript files in your js directory and they are referenced correctly.
 
 Second, jQuery 3.0+ is known as buggy when used with the bootstrap version we use in the lectures. You are advised to use the same jQuery version as that is used in the class (jquery-1.11.3.min.js or jquery-2.1.4.min.js). You can get a copy from any of the latter example code folders in the course repo. For example,
 
