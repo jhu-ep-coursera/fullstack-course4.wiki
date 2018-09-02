@@ -301,11 +301,11 @@ You can try manually adjusting the quality yourself by clicking on the gear icon
 A: Since at this point all the quizzes in the course have been taken by thousands of students, it's unlikely that there is actually something wrong with the quiz in question. It's much more likely that you either didn't answer the questions correctly. EVEN MORE likely is that you misunderstood the way Coursera presents correct answers to you. This happens all the the time and is due to the confusing way Coursera marks answers as correct or incorrect.
 
 For example, if there is a multiple choice question, Coursera will mark an unchecked answer CORRECT RESPONSE if that answer was NOT supposed to be chosen:
-![Correct Quiz Response Screenshot](http://jhu-ep-coursera.github.io/fullstack-course4/wiki-images/CorrectQuizResponse.png)
+![Correct Quiz Response Screenshot](https://github.com/jhu-ep-coursera/fullstack-course4/blob/master/images/CorrectQuizResponse.png)
 Note how Coursera marked the first answer, which was NOT selected by the student. It was marked CORRECT RESPONSE. What it means to communicate is that your LACK OF RESPONSE was correct on that answer.
 
 On the other hand, if you don't select an answer that's supposed to be selected, it will mark it as INCORRECT RESPONSE, i.e., your LACK OF RESPONSE on that answer was incorrect. For example:
-![Incorrect Quiz Response Screenshot](http://jhu-ep-coursera.github.io/fullstack-course4/wiki-images/IncorrectQuizResponse.png)
+![Incorrect Quiz Response Screenshot](https://github.com/jhu-ep-coursera/fullstack-course4/blob/master/images/IncorrectQuizResponse.png)
 
 Lastly, **if you still think that's something is wrong with the quiz** or you don't understand why it's failing you, please try to take a screenshot of the your GRADED quiz and post it to the corresponding Week forum, asking your fellow students for help.
 
